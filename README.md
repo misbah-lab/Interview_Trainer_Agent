@@ -83,6 +83,7 @@ Project Duration: July–August 2025
 ✅ Getting Started with AI
 ✅ Watsonx Prompt Template Lab
 ✅ Retrieval-Augmented Generation (RAG) Lab
+✅ Learning Plan for Mastering Data with Machine Learning Internship- Oct 2024
 (Badge screenshots included in PPT)
 
 ⸻
